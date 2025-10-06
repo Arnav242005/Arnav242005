@@ -123,7 +123,7 @@ Each project highlights my commitment to clean architecture, scalable solutions,
 
 ### 🌐 Connect with Me  
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/arnavjadhav)  
+- 💼 [LinkedIn][(https://www.linkedin.com/in/arnavjadhav) ](https://www.linkedin.com/in/arnav-jadhav-989175250/) 
 - 🧑‍💻 [GitHub](https://github.com/Arnav242005)
 
 ---
