@@ -8,7 +8,7 @@
 I’m a passionate **Java Full Stack Developer** who enjoys designing and developing robust, scalable, and secure web applications.  
 From crafting sleek, responsive UIs with **React** to building powerful backends with **Spring Boot**, I love turning ideas into production-ready digital solutions.
 
-- 🧠 Skilled in **Spring Boot**, **Spring Security**, **Spring AOP**, and **Spring Data JPA**  
+- 🧠 Skilled in **Spring Boot**, **Spring Security**, **Spring AOP**, **Spring Data JPA** , **Spring Data REST** and **Spring MVC**.
 - ⚙️ Experienced in designing **RESTful APIs**, implementing **authentication & authorization**, and building maintainable backend systems  
 - ⚡ Proficient in **React**, **JavaScript (ES6+)**, and **modern UI frameworks** for dynamic front-end development  
 - 🗄️ Strong understanding of **MySQL**, **JPA/Hibernate**, and efficient data modeling  
@@ -19,9 +19,9 @@ From crafting sleek, responsive UIs with **React** to building powerful backends
 ### 🛠️ Tech Stack  
 
 **Frontend:** React, JavaScript, HTML5, CSS3, Bootstrap, Tailwind CSS, Typescript, Angular
-**Backend:** Java, Spring Boot, Spring Security, Spring AOP, Spring Data JPA, Java EE
+**Backend:** Java, Spring Boot, Spring Security, Spring AOP, Spring Data JPA, Java EE, Spring MVC
 **Database:** MySQL, PostgreSql
-**Tools & Platforms:** Maven, Postman, Git, IntelliJ IDEA, VS Code
+**Tools & Platforms:** Maven, Postman, Git, IntelliJ IDEA, VS Code, Spring Tool Suite, Eclipse IDE
 
 ---
 
