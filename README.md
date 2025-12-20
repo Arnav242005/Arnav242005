@@ -18,7 +18,7 @@ From crafting sleek, responsive UIs with **React** to building powerful backends
 
 ### 🛠️ Tech Stack  
 
-**Frontend:** React, JavaScript, HTML5, CSS3, Bootstrap, Tailwind CSS  
+**Frontend:** React, JavaScript, HTML5, CSS3, Bootstrap, Tailwind CSS, Typescript, Angular
 **Backend:** Java, Spring Boot, Spring Security, Spring AOP, Spring Data JPA, Java EE
 **Database:** MySQL, PostgreSql
 **Tools & Platforms:** Maven, Postman, Git, IntelliJ IDEA, VS Code
